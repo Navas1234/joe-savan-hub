@@ -1,0 +1,18 @@
+{
+  "name": "Joe Savan Hub",
+  "short_name": "Joe Savan",
+  "description": "Links, services, travel updates and videos.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0c110f",
+  "theme_color": "#101714",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
