@@ -13,7 +13,7 @@
 <body>
   <header class="topbar">
     <a class="brand" href="#home" aria-label="Joe Savan home">
-      <span class="brand-mark">JS</span><span>JOE SAVAN</span>
+      <img class="brand-mark" src="icon.svg" alt="Joe Savan logo"><span>JOE SAVAN</span>
     </a>
     <button class="install-btn" id="installBtn" hidden>Install app</button>
   </header>
@@ -21,7 +21,7 @@
   <main id="home">
     <section class="hero panel">
       <div class="eyebrow">PERSONAL HUB</div>
-      <div class="hero-mark" aria-hidden="true">JS</div>
+      <img class="hero-mark" src="icon.svg" alt="Joe Savan JS logo">
       <h1>Joe Savan</h1>
       <p class="formula">H₂ · E = mc²</p>
       <p class="muted">One place for my links, services, travel updates and videos.</p>
@@ -64,11 +64,19 @@
     </section>
 
     <section class="section" id="trips">
-      <div class="eyebrow">ON THE MOVE</div><h2>Visiting schedule</h2>
-      <div class="trip-grid">
-        <article class="trip-card"><span class="country">LAOS</span><h3>Laos</h3><p>Dates: to be added</p><p>Price: to be confirmed</p></article>
-        <article class="trip-card"><span class="country">MALAYSIA</span><h3>Malaysia</h3><p>Dates: to be added</p><p>Price: to be confirmed</p></article>
-        <article class="trip-card"><span class="country">INDIA</span><h3>India</h3><p>Dates: to be added</p><p>Price: to be confirmed</p></article>
+      <div class="eyebrow">ON THE MOVE</div><h2>Countries &amp; cities</h2>
+      <p class="muted">Destinations for future visits. Laos is intentionally excluded. Dates and prices will be announced when confirmed.</p>
+      <div class="panel destination-panel">
+        <h3>Asia</h3>
+        <div class="destination-list">Afghanistan · Armenia · Azerbaijan · Bahrain · Bangladesh · Bhutan · Brunei · Cambodia · China · Cyprus · Georgia · India · Indonesia · Iran · Iraq · Israel · Japan · Jordan · Kazakhstan · Kuwait · Kyrgyzstan · Lebanon · Malaysia · Maldives · Mongolia · Myanmar · Nepal · North Korea · Oman · Pakistan · Palestine · Philippines · Qatar · Saudi Arabia · Singapore · South Korea · Sri Lanka · Syria · Taiwan · Tajikistan · Thailand · Timor-Leste · Türkiye · Turkmenistan · United Arab Emirates · Uzbekistan · Vietnam · Yemen</div>
+        <h3>Australia</h3>
+        <div class="destination-list">Sydney · Melbourne · Brisbane · Perth · Adelaide · Canberra · Gold Coast · Hobart · Darwin</div>
+        <h3>United States</h3>
+        <div class="destination-list">New York City · Los Angeles · Chicago · San Francisco · Miami · Washington, D.C. · Boston · Seattle · Las Vegas · Houston · Dallas · Atlanta · Honolulu</div>
+        <h3>Europe</h3>
+        <div class="destination-list">Germany: Berlin · Munich · Hamburg · Frankfurt · Cologne · France: Paris · Marseille · Lyon · Nice · Toulouse · Spain: Madrid · Barcelona · Valencia · Seville · Málaga</div>
+        <h3>South America</h3>
+        <div class="destination-list">Brazil: São Paulo · Rio de Janeiro · Brasília · Salvador · Belo Horizonte · Recife</div>
       </div>
       <div class="panel location-panel"><div><h3>Send my location</h3><p class="muted">Create a location link from your device and share it with Joe.</p></div><button class="secondary" id="locationBtn">Share location</button></div>
       <p class="tiny" id="locationStatus" aria-live="polite"></p>
